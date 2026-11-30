@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto Mono", monospace;
+}
+
+
+
+header {
+    width: 100%;
+    height: 10vh;
+    background-color: rgb(97, 88, 88);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-transform: uppercase;
+    color: rgb(180, 177, 177);
+}
+
+.logo {
+    margin-left: 40px;
+}
+
+.logo:hover {
+    color: white;
+    transition: all 0.3s ease-in;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+    margin-right: 40px;
+    font-size: 20px;
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: rgb(180, 177, 177);
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: all 0.8s linear;
+}
+
+.menu li a:hover {
+    background-color: rgb(65, 65, 178);
+    color: white;
+
+}
+
+.main {
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+        url('/immagini/copertina.jpg');
+  
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.main h2 {
+    color: rgb(180, 177, 177);
+    text-transform: uppercase;
+}
+
+.main p{
+    background-color: rgba(180, 177, 177, 0.6);
+    border: 1px solid black;
+    width: 50%;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.main a{
+    text-transform: uppercase;
+    text-decoration: none;
+    background-color: rgb(65, 65, 178);
+    padding: 15px 20px;
+    border-radius: 10px;
+    color: rgb(180, 177, 177);
+    transition: all 0.7s ease-in;
+}
+
+.main a:hover{
+    transform: scale(1.1);
+    color: white;
+    cursor: pointer;
+}
+
+
+.discipline{
+    background-color: rgb(97, 88, 88);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cards-container{
+    width: 80%;
+    margin: 50px;
+    height: 600px;
+   
+    
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 60px;
+}
+.card{
+    background-color: rgba(180, 177, 177, 0.6);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+    border-radius: 15px;
+    box-shadow: 18px 17px 32px 0 rgba(0, 0, 0, 0.5);
+    transition: all 0.7s ease-in;
+    
+
+    
+}
+
+.card img{
+    width: 80%;
+    border-radius: 15px;
+    
+}
+
+.card h3{
+    font-size: 30px;
+    text-transform: uppercase;
+}
+
+.card p{
+    font-size: 20px;
+}
+
+.card:hover{
+    transform: translatey(-15px);
+}
+
+footer{
+    height: 150px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.contatti{
+    width: 100%;
+    height: 400px;
+    background-color:rgb(180, 177, 177) ;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+
+}
+.logo-container a {
+    padding: 25px;
+}
+
+.contatti h2{
+    text-transform: uppercase;
+    font-size: 30px;
+}
+
+
+
+
+
